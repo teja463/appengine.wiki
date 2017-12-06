@@ -25,7 +25,7 @@ mvn appengine:deploy
 gcloud app browse
 ```
 
-* If you see below error in WEB-INF folder goto appengine-web.xml and add below entry
+* If you see below error when deploying go to WEB-INF folder goto appengine-web.xml and add below entry
 ```xml
  <runtime>java8</runtime>
 ```
